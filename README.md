@@ -1,39 +1,69 @@
 # Hi there 👋, I'm Reza Habibi!
 
-I'm a "web & mobile" developer passionate about building awesome applications with **NestJS**, **React Native**, and real-time communication technologies like **Mediasoup** and **WebRTC**.
+I'm a **Full-Stack Developer** with 6+ years of experience designing, developing, and deploying scalable applications. I specialize in **Backend Engineering, DevOps, and AI Engineering**, with a strong focus on building high-performance APIs, distributed systems, cloud infrastructure, and intelligent automation solutions.
 
-## 🔧 Technologies & Tools
+I enjoy solving complex engineering problems and turning ideas into reliable, production-ready software.
 
-### Backend (NestJS)
-- 🖥️ **NestJS** (Node.js)
-- 🛠️ **TypeScript** for strong typing
-- 🧪 **Jest** for testing
-- 📦 **Docker** for containerization
-- 🚀 **NGINX** for load balancing and reverse proxy
-- 🗄️ **MongoDB** for NoSQL database
+## 🚀 Technologies & Tools
 
-### Mobile (React Native)
-- 📱 **React Native** for cross-platform mobile apps
-- 📱 **Expo** for easier development and deployment
+### ⚙️ Backend Engineering
+- **Languages:** TypeScript, JavaScript, Node.js
+- **Frameworks:** NestJS, Express.js
+- **API Development:** REST APIs, GraphQL
+- **ORMs:** Prisma, TypeORM
+- **Databases:** PostgreSQL, MongoDB, MySQL
+- **Caching & Messaging:** Redis, BullMQ
+- **Testing:** Jest
+- **Architecture:** Microservices, Modular Architecture, Event-Driven Systems
 
-### Real-time Communication
-- 🎥 **Mediasoup** for WebRTC-based video conferencing
-- 📡 **WebRTC** for real-time peer-to-peer communication
-- 🎬 **FFmpeg** for video and audio processing
+### ☁️ DevOps & Infrastructure
+- **Containerization:** Docker, Docker Compose
+- **Web Servers:** NGINX
+- **Process Management:** PM2
+- **Cloud & Deployment:** VPS, Linux Server Administration
+- **CI/CD:** GitHub Actions
+- **Networking:** Reverse Proxy, Load Balancing, SSL/TLS
+- **Monitoring:** Logging, Performance Monitoring
+- **Version Control:** Git, GitHub
 
-### Databases & Caching
-- 💾 **PostgreSQL** for relational database needs
-- 🔍 **Redis** for caching and optimization
-- 🗃️ **MongoDB** for document-based NoSQL database
+### 🤖 AI Engineering
+- **LLM Integration:** OpenAI API, Groq API
+- **AI Applications:** AI Chatbots, AI Agents
+- **Automation:** Workflow Automation, API Integrations
+- **AI-powered Systems:** Tool Calling, Function Calling
+- **Knowledge Integration:** Website-based AI Assistants, RAG fundamentals
 
-## 🔗 Connect with Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/rezahabibi)
-- 🐦 [Twitter](https://twitter.com/RezaHabibi1001)
-- 📧 Email: [rezahabibi.tech@gmail.com](mailto:rezahabibi.coder@gmail.com)
+### 🎥 Real-Time Communication & Media
+- **WebRTC:** Real-Time Audio & Video Communication
+- **Mediasoup:** SFU-based Video Conferencing
+- **FFmpeg:** Audio & Video Processing
+- **Socket.IO:** Real-Time Bidirectional Communication
 
-## 💬 Ask me about:
-- Building scalable backend APIs with **NestJS**
-- Cross-platform mobile app development with **React Native**
-- Real-time video and audio communication with **Mediasoup** and **WebRTC**
-- Dockerizing your applications
-- Integrating third-party APIs in Node.js
+### 🛠️ Additional Technologies
+- React.js
+- React Native
+- Next.js
+- Expo
+- HTML5, CSS3
+
+## 🔗 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/rezahabibi
+- 🐦 Twitter: https://twitter.com/RezaHabibi1001
+- 🌐 Website: https://rezahabibi.site
+- 📧 Email: rezahabibi.coder@gmail.com
+
+## 💬 Ask Me About
+
+- Building scalable backend systems with NestJS and Node.js
+- Designing RESTful and GraphQL APIs
+- PostgreSQL, Prisma, MongoDB, and Redis
+- Dockerizing and deploying production applications
+- Linux server administration and DevOps
+- AI chatbots, AI agents, and LLM integrations
+- Real-time communication with WebRTC and Mediasoup
+- Building reliable and scalable software architectures
+
+---
+
+⭐ **Building scalable systems, automating workflows, and exploring the future of AI.**
